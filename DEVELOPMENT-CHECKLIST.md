@@ -1,0 +1,15 @@
+# IFRS Academy 4.0 development checklist
+
+2026-12-16 — Preview 11 baseline. Preserve existing storage keys, 42 IAS16 lessons and 14 cases, approved visual layout and page curl.
+
+- [x] Fix study timer drift under background throttling using elapsed wall-clock time; JavaScript syntax parsed successfully.
+- [ ] Verify timer and reader in actual browser and deployed Pages.
+- [ ] Audit storage and migration, autosave and recovery.
+- [ ] Reader search, notes, bookmarks, highlights and accessibility.
+- [ ] Exam timing, marking, review and autosave.
+- [ ] Spaced repetition and analytics.
+- [ ] Offline and lazy loading; architecture and security audit.
+- [ ] Audit IAS16 against accessible BPP sources and current ACCA syllabus; deepen original bilingual examples and cases.
+- [ ] Final regression tests and deployment verification.
+
+No IAS20 expansion before explicit approval. No browser or source-book verification claimed in this round.
