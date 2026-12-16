@@ -81,3 +81,44 @@ body:not(.dark)>header,body:not(.dark)>nav{background:#faf7efed;color:#173e3b;bo
 
 /* Align header and sidebar edges; remove legacy gold active border */
 body>nav button.active b{background:transparent!important;color:inherit}body>nav button.active{border-inline-start:0!important}body>nav button b svg{stroke:currentColor} @media screen and (min-width:1000px){body:has(>nav){padding-left:225px}body>header{box-sizing:border-box;margin-left:-225px;height:76px;min-height:76px;padding:12px 24px;border:0!important;border-bottom:1px solid var(--line)!important;border-radius:0}body>nav{box-sizing:border-box;top:76px;width:225px;border:0!important;border-right:1px solid var(--line)!important;border-radius:0;padding:12px 10px}body>nav button{box-sizing:border-box;width:100%;margin:0;min-height:44px}body>nav button b{padding:0;background:transparent}body>main{margin-inline:auto}}
+
+/* Mobile campus — compact shell, consistent touch targets, desktop unchanged */
+@media screen and (max-width:600px){
+body>header{padding:10px 12px;gap:8px;min-height:60px;font-size:16px;line-height:1.15;box-shadow:none}
+body>header .academy-crest{padding:6px;flex:0 0 36px;width:36px;height:36px;display:grid;place-items:center}
+body>header .academy-crest svg{width:24px;height:24px}
+body>header>div{flex:1;min-width:0;white-space:nowrap;font-size:clamp(14px,4vw,17px)}
+body>header small{font-size:8px;letter-spacing:.02em;white-space:normal;line-height:1.3;margin-top:3px}
+body>header button{margin:0;flex-shrink:0;padding:7px 9px;font-size:12px;min-height:36px;border-radius:10px}
+body>header .header-library{display:none}
+body>main{padding:12px 12px calc(88px + env(safe-area-inset-bottom));width:100%;max-width:100%}
+body .campus-grid,body .campus-center,body .campus-right{gap:10px}
+body .campus-welcome{display:grid;grid-template-columns:minmax(0,1fr) 36%;gap:8px;min-height:0;padding:15px;border-radius:16px;align-items:center}
+body .campus-welcome>div{min-width:0}
+body .campus-kicker{font-size:9px;letter-spacing:.06em;line-height:1.2;color:var(--muted)}
+body .campus-welcome h1{font-size:clamp(24px,6.8vw,30px);line-height:1.05;margin:8px 0}
+body .campus-welcome h1 em{font-size:1.12em}
+body .campus-welcome p{font-size:12px;line-height:1.4;margin:8px 0}
+body .campus-welcome img{width:100%;max-height:125px;object-fit:contain}
+body .campus-welcome .primary{font-size:12px;line-height:1.2;padding:10px 8px;min-height:40px;margin-top:6px;width:100%;background:#23594e;color:#fff;border-radius:10px}
+body .campus-shortcuts{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+body .campus-shortcuts button{min-height:70px;padding:9px 3px;gap:5px;border-radius:12px;font:600 11px/1.2 system-ui,sans-serif}
+body .campus-shortcuts svg{width:23px;height:23px}
+body .campus-card{padding:14px;border-radius:14px}
+body .campus-card h2{font-size:18px;margin-bottom:8px}
+body .campus-card .v4-resume{flex-wrap:nowrap;gap:12px;padding:0}
+body .campus-card .v4-resume>div:last-child{min-width:0;flex:1}
+body .campus-card .v4-resume button{font-size:12px;padding:9px;width:auto;max-width:100%}
+body .campus-book{flex:0 0 76px;min-height:105px;padding:8px}
+body .campus-book strong{font-size:19px}
+body>nav{display:flex;justify-content:flex-start;align-items:stretch;overflow-x:auto;scrollbar-width:none;gap:3px;padding:5px 5px calc(5px + env(safe-area-inset-bottom));border-radius:0;max-width:none;width:100%;background:#173e3b}
+body>nav::-webkit-scrollbar{display:none}
+body>nav button,body>nav button.library-launch{flex:0 0 calc((100% - 12px)/5);min-width:0;max-width:none;margin:0;padding:5px 2px;min-height:56px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:4px;font:600 10px/1.15 system-ui,sans-serif;text-align:center;border-radius:9px;white-space:normal}
+body>nav button b{padding:0;display:grid;place-items:center;height:22px}
+body>nav button svg{width:21px;height:21px}
+body.dark{--bg:#101e1d;--card:#1b302e;--fg:#eef4ee;--muted:#a9c1b8;--line:#38514c}
+body.dark .campus-welcome img,body.dark .campus-right img{filter:brightness(0) invert(.84);opacity:.75}
+body.dark .campus-shortcuts span{color:#a1c8b7}
+body.dark .campus-welcome{background:linear-gradient(120deg,#203a35,#142723)}
+body .reader-tools input,body .reader-tools select{font-size:16px;min-width:0;max-width:100%}
+}
