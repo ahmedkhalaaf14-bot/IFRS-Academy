@@ -23,3 +23,5 @@ No IAS20 expansion before explicit approval. No browser or source-book verificat
 - 2026-12-16: archived exam review now exposes saved answer, bilingual question/model answer and marking guide; failed score writes restore prior in-memory score. Syntax parsed successfully. Browser and deployment verification still pending.
 
 - 2026-12-16: exam start restores previous in-memory attempt on failed persistence and attempts archive rollback; manual submission reports failed persistence instead of showing successful submission. Syntax parsed. Browser/storage fault injection and deployment pending; rollback is best effort, not atomic.
+
+- 2026-12-16: weekly schedule validates individual saved entries, enforces Friday rest, validates clock ranges and retains prior plan on storage write failure. JavaScript syntax parsed; browser and deployment verification pending. Existing storage key retained.
