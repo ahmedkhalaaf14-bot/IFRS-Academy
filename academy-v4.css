@@ -36,3 +36,15 @@ body .textbook .book-controls{border-radius:8px}body .textbook #toc16{border-rad
 @media(min-width:1000px){body>nav{padding:22px 10px}body>nav button{min-height:43px}main{max-width:1180px;padding-inline:32px}}
 @media(max-width:600px){main .hero{padding:22px}main .v4-resume{padding:16px}main .library-book-card{padding:12px;gap:12px}main .book-cover{height:112px;flex-basis:78px}main .tile{min-height:80px;padding:12px}body>nav button{color:#d4deeb}}
 @media print{body>header,body>nav{display:none}}
+
+/* Preview 3 — approved ivory and petrol editorial direction */
+:root{--v4-navy:#173e3b;--v4-gold:#52736b}
+body:not(.dark){--bg:#f4f0e8;--card:#fffdf8;--fg:#183632;--muted:#65716b;--line:#d9ddd4;background:radial-gradient(ellipse at 85% 0,#e0e7df,transparent 55%),#f4f0e8}
+body>header,body>nav{background:#173e3b;color:#f8f5ec}body>header small{color:#d1e0d7}body>header .logo{background:#e8eee5;color:#173e3b}body>nav button.active{background:#e6eee2;color:#173e3b}body>nav button{color:#e1e9e3}
+body:not(.dark) main .hero{background:linear-gradient(115deg,#fffdf7e8,#e0e9dfc9);color:#173e3b;border:1px solid #fff;box-shadow:0 8px 25px #173e3b12;backdrop-filter:blur(18px);padding-right:clamp(20px,25vw,310px)}
+body:not(.dark) main .hero small{color:#526b63}main .hero:after{right:18px;top:12px;width:clamp(100px,22vw,260px);height:calc(100% - 24px);border:0;border-radius:0;box-shadow:none;background:url('campus-ink.svg') center/contain no-repeat}
+main .hero progress,main progress{accent-color:#38665a}main .stat{border-top:1px solid var(--line)}main .tile span{color:#52736b}main .v4-resume{border-inline-start:3px solid #52736b}main .v4-resume:before{content:'IAS 16';display:grid;place-items:center;flex:0 0 78px;height:105px;background:linear-gradient(90deg,#102c29,#30574d 9%,#173e3b 15%);color:#f4f0e8;font: bold 20px Georgia;border-radius:3px 7px 7px 3px;box-shadow:5px 5px 9px #173e3b30}
+body:not(.dark) main .tile,body:not(.dark) main .stat,body:not(.dark) main .v4-resume{background:#fffdf8c9;backdrop-filter:blur(14px);box-shadow:0 4px 16px #173e3b0b;border-radius:14px}
+main .library-overview,main .library-stop.completed .book-cover{background:#173e3b}body .textbook .book-tabs button[aria-pressed=true]{background:#173e3b;color:#f5f3ec}body .textbook>h1{border-color:#52736b}
+body>nav .library-launch{background:transparent;color:inherit;border:0;margin:0;padding:10px;font:inherit;border-radius:8px}
+@media(max-width:600px){body:not(.dark) main .hero{padding-right:22px;padding-bottom:120px}main .hero:after{top:auto;bottom:8px;right:12px;width:140px;height:105px}main .v4-resume:before{flex-basis:58px;height:82px;font-size:16px}}
