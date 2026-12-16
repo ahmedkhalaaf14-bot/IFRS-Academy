@@ -13,3 +13,26 @@ main .v4-resume button{flex-shrink:0;background:var(--v4-navy);color:white;borde
 main .tile{border:1px solid var(--line);border-radius:16px;background:var(--card);min-height:84px}
 main .section{font-size:19px;letter-spacing:-.02em;margin-top:26px}
 @media(max-width:600px){main .v4-resume{padding:15px;gap:10px;flex-wrap:wrap}main .v4-resume button{width:100%}main .stat{padding:12px}main .hero{border-radius:18px}}
+
+/* Preview 2: academic editorial workspace */
+body:not(.dark){--bg:#f7f4ee;--card:#fffefa;--fg:#172b43;--line:#e4ded2;--muted:#68717c}
+body>header{background:#142942;color:#fff;border:0;padding-block:15px;box-shadow:0 4px 20px #14294220}
+body>header small{color:#dfc38b}body>header .logo{background:#d9bd83;color:#142942;border-radius:8px}body>header button{background:#ffffff12;color:white;border:1px solid #ffffff40}
+body>nav{background:#142942;border-color:#ffffff20}body>nav button{color:#c4d0df;border-radius:8px}body>nav button.active{background:#ffffff15;color:#f3d99e}body>nav button:hover{background:#ffffff10}
+main>h1{font-family:Georgia,serif;font-weight:600;letter-spacing:-.035em}main .v4-welcome{font-size:clamp(32px,5vw,52px)}
+main .hero{position:relative;overflow:hidden;border-radius:12px;background:linear-gradient(115deg,#142942 20%,#203d58 75%,#344c60);border:1px solid #b99a6066;padding:34px}
+main .hero:after{content:"";position:absolute;right:-35px;top:-65px;width:240px;height:240px;border:1px solid #d9bd8333;border-radius:50%;box-shadow:0 0 0 24px #d9bd8310,0 0 0 48px #d9bd830b;pointer-events:none}
+main .hero h2{font-family:Georgia,serif;font-weight:500}main .hero progress{accent-color:#d9bd83}
+main .v4-resume{border-radius:10px;padding:24px;box-shadow:0 5px 20px #14294208}main .v4-resume h2{font-family:Georgia,serif;font-size:32px}
+main .stat{border-radius:10px;border-top:2px solid #b99a60}main .tile{border-radius:10px;min-height:100px;text-align:left;padding:16px}main .tile span{color:#9a773b}
+main .section{font-family:Georgia,serif;font-size:23px;font-weight:600}
+main .library-overview{background:#142942;color:#fff;border-radius:12px;padding:28px}
+main .academic-roadmap{max-width:none}main .library-book-card{border-radius:10px;padding:22px;gap:26px}main .book-description>strong{font-size:clamp(18px,2.5vw,27px)}main .book-cover{height:170px;flex-basis:120px}
+main .library-stop.completed .book-cover{background:linear-gradient(90deg,#0d2034,#38536b 8%,#142942 14%,#233e59)}
+main article:not(.hero):not(.journeyhead){border-radius:12px}main .choice{border-radius:8px}main textarea{border:1px solid var(--line);background:var(--card);color:var(--fg)}
+body .library-panel.textbook{background:var(--bg);color:var(--fg)}body .textbook>h1{font-family:Georgia,serif;font-weight:500;font-size:clamp(24px,3vw,38px);border-bottom:1px solid #b99a60;padding-bottom:14px}
+body .textbook .book-tabs{background:var(--card);padding:8px;border:1px solid var(--line);border-radius:10px}body .textbook .book-tabs button[aria-pressed=true]{background:#142942;color:#f3d99e}
+body .textbook .book-controls{border-radius:8px}body .textbook #toc16{border-radius:8px}
+@media(min-width:1000px){body>nav{padding:22px 10px}body>nav button{min-height:43px}main{max-width:1180px;padding-inline:32px}}
+@media(max-width:600px){main .hero{padding:22px}main .v4-resume{padding:16px}main .library-book-card{padding:12px;gap:12px}main .book-cover{height:112px;flex-basis:78px}main .tile{min-height:80px;padding:12px}body>nav button{color:#d4deeb}}
+@media print{body>header,body>nav{display:none}}
