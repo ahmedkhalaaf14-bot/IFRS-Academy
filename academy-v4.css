@@ -48,3 +48,17 @@ body:not(.dark) main .tile,body:not(.dark) main .stat,body:not(.dark) main .v4-r
 main .library-overview,main .library-stop.completed .book-cover{background:#173e3b}body .textbook .book-tabs button[aria-pressed=true]{background:#173e3b;color:#f5f3ec}body .textbook>h1{border-color:#52736b}
 body>nav .library-launch{background:transparent;color:inherit;border:0;margin:0;padding:10px;font:inherit;border-radius:8px}
 @media(max-width:600px){body:not(.dark) main .hero{padding-right:22px;padding-bottom:120px}main .hero:after{top:auto;bottom:8px;right:12px;width:140px;height:105px}main .v4-resume:before{flex-basis:58px;height:82px;font-size:16px}}
+
+/* Preview 4: bookshelf journey, replacing vertical timeline */
+main .academic-roadmap{display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:22px;padding:20px 0;max-width:none}
+main .academic-roadmap:before,main .library-stop:before,main .library-stop:after{display:none!important}
+main .library-stop{display:block;position:relative;margin:0;padding:0;min-width:0}
+main .library-node{position:absolute;top:10px;left:10px;z-index:2;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:50%;width:28px;height:28px;display:grid;place-items:center;font-size:11px}
+main .library-book-card{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;width:100%;height:100%;padding:22px 14px 16px;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:15px;text-align:center;box-shadow:0 5px 18px #173e3b10}
+main .library-book-card .book-cover{position:relative;flex:none;width:112px;height:158px;min-height:158px;background:linear-gradient(90deg,#15322e,#50746a 8%,#234b43 13%,#173e3b);color:#f5f0e5;box-shadow:6px 5px 0 #d8d5ca,9px 8px 12px #173e3b30;border-radius:3px 7px 7px 3px}
+main .library-stop.upcoming .book-cover{background:linear-gradient(90deg,#4d5550,#a1a79d 8%,#68736b 13%,#526058);opacity:.85}
+main .library-book-card .book-description{display:flex;flex-direction:column;align-items:center;gap:8px;width:100%;flex:1;border-top:3px double var(--line);padding-top:12px}
+main .book-description>strong{font:600 18px/1.25 Georgia,serif}
+main .book-description .book-action{margin-top:auto;color:var(--fg);font-size:12px}
+main .library-overview{background:linear-gradient(110deg,#173e3b,#355e53);border-radius:16px;position:relative;overflow:hidden}
+@media(max-width:600px){main .academic-roadmap{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}main .library-book-card{padding:18px 8px 12px;gap:12px}main .library-book-card .book-cover{width:86px;height:122px;min-height:122px}main .book-description>strong{font-size:15px}}
