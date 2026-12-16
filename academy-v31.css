@@ -49,3 +49,7 @@ body.dark .textbook #body16:before,body.dark .textbook #body16:after{background:
 .textbook #toc16 a.selected .toc-number{background:transparent;color:var(--green)}
 .textbook #body16{touch-action:pan-y pinch-zoom}
 @media(max-width:999px){.textbook .toc-title>span{font-size:15px}.textbook .toc-title small{font-size:16px}}
+
+/* Full-width mobile reading and full page turn */
+.textbook #body16{perspective:1600px;overflow-anchor:none}.textbook{overflow-anchor:none}.textbook #body16>article{transform-origin:left center;backface-visibility:hidden}
+@media(max-width:999px){.library-panel.textbook{padding-left:8px;padding-right:8px}.textbook #body16{margin:8px 7px 18px 0;max-width:100%}.textbook #body16>article{padding:20px 14px;min-height:0}.textbook #body16 p{font-size:16px;line-height:1.75}.textbook #body16 p[dir=rtl]{font-size:16px;line-height:1.85;padding-inline-start:8px}.textbook #body16:before{inset:4px -3px -4px 2px}.textbook #body16:after{inset:7px -6px -7px 4px}.textbook #body16 h2{margin-bottom:14px}}
