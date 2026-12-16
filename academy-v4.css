@@ -1,0 +1,15 @@
+/* IFRS Academy 4 design layer — dashboard and shared shell only */
+:root{--v4-navy:#142942;--v4-gold:#b99a60;--v4-radius:18px}
+body:not(.dark){--bg:#f3f5f8;--card:#fff;--fg:#142942;--muted:#5e6d80;--line:#dfe5ec}
+main .v4-welcome{font-size:clamp(27px,4vw,42px);letter-spacing:-.045em;margin-bottom:4px}
+main .v4-intro{color:var(--muted);margin:0 0 22px;line-height:1.6}
+main .hero{border-radius:24px;padding:clamp(20px,4vw,34px);background:linear-gradient(125deg,#142942,#284765);color:#fff;box-shadow:0 12px 28px #14294218}
+main .hero small{color:#e0e8f2}main .hero h2{font-size:clamp(28px,5vw,44px);letter-spacing:-.035em}
+main .stats{gap:10px}main .stat{border:1px solid var(--line);border-radius:16px;padding:16px;box-shadow:none}
+main .stat strong{font-size:clamp(19px,3vw,28px);font-variant-numeric:tabular-nums}
+main .v4-resume{display:flex;align-items:center;justify-content:space-between;gap:16px;background:var(--card);border:1px solid var(--line);border-inline-start:4px solid var(--v4-gold);border-radius:var(--v4-radius);padding:20px;margin:20px 0}
+main .v4-resume small{font-size:10px;letter-spacing:.12em;color:var(--muted)}main .v4-resume h2{margin:6px 0;font-size:25px}main .v4-resume p{margin:0;color:var(--muted);font-size:13px}
+main .v4-resume button{flex-shrink:0;background:var(--v4-navy);color:white;border:0;padding:12px 16px;border-radius:12px}
+main .tile{border:1px solid var(--line);border-radius:16px;background:var(--card);min-height:84px}
+main .section{font-size:19px;letter-spacing:-.02em;margin-top:26px}
+@media(max-width:600px){main .v4-resume{padding:15px;gap:10px;flex-wrap:wrap}main .v4-resume button{width:100%}main .stat{padding:12px}main .hero{border-radius:18px}}
