@@ -56,3 +56,5 @@ body.dark .textbook #body16:before,body.dark .textbook #body16:after{background:
 
 .textbook #body16>.page-turn-overlay{position:absolute;inset:0 0 auto;z-index:5;pointer-events:none;margin:0;will-change:transform,opacity;transform-origin:left center}
 @media(max-width:999px){.library-panel.textbook{padding-inline:3px}.textbook #body16{margin:6px 4px 14px 0;max-width:none}.textbook #body16>article{padding:17px 9px;border-radius:3px 7px 7px 3px}.textbook #body16 p[dir=rtl]{padding-inline-start:5px}.textbook #body16:before{inset:3px -2px -3px 1px}.textbook #body16:after{inset:5px -3px -5px 2px}}
+
+.textbook #body16>.curl-under{position:absolute;inset:0 0 auto;z-index:1;margin:0;pointer-events:none}.textbook #body16>.curl-front{position:relative;z-index:2;will-change:clip-path,transform;transform-origin:left center}.textbook #body16>.curl-shade{position:absolute;top:0;bottom:0;z-index:3;pointer-events:none;background:linear-gradient(90deg,transparent,#51432f44 28%,#fff9 48%,#51432f55 60%,transparent);border-radius:50% 8px 8px 50%;will-change:left,opacity;box-shadow:5px 0 12px #14294218}
