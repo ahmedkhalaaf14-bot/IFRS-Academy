@@ -1,0 +1,54 @@
+name: IAS 16 browser acceptance
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright
+      - run: python -m playwright install --with-deps chromium
+      - name: Browser acceptance
+        run: |
+          python -m http.server 8765 > /tmp/academy-server.log 2>&1 &
+          python - <<'PY'
+          from playwright.sync_api import sync_playwright, expect
+          with sync_playwright() as p:
+              browser = p.chromium.launch()
+              page = browser.new_page()
+              errors = []
+              page.on("pageerror", lambda e: errors.append(str(e)))
+              page.goto("http://127.0.0.1:8765/index.html")
+              page.wait_for_function("typeof window.openExpandedIAS16 === 'function'")
+              page.evaluate("window.openExpandedIAS16()")
+              expect(page.locator("#body16 > article")).to_have_count(42)
+              expect(page.locator(".library-panel textarea")).to_have_count(14)
+              page.locator("#lang16").select_option("en")
+              expect(page.locator("#body16 p[dir=rtl]")).to_have_count(0)
+              page.locator("#lang16").select_option("ar")
+              expect(page.locator("#body16 p[dir=rtl]")).to_have_count(84)
+              for i in range(14):
+                  page.locator(".library-panel textarea").nth(i).fill(f"test {i}")
+              page.reload()
+              page.wait_for_function("typeof window.openExpandedIAS16 === 'function'")
+              page.evaluate("window.openExpandedIAS16()")
+              for i in range(14):
+                  expect(page.locator(".library-panel textarea").nth(i)).to_have_value(f"test {i}")
+              page.get_by_role("button", name="Mark IAS 16 complete", exact=True).click()
+              page.reload()
+              page.wait_for_function("typeof window.openExpandedIAS16 === 'function'")
+              page.evaluate("window.openExpandedIAS16()")
+              expect(page.get_by_role("button", name="Completed ✓", exact=True)).to_be_visible()
+              page.locator("#exit16").click()
+              expect(page.locator("#body16")).to_have_count(0)
+              assert not errors, errors
+              browser.close()
+          PY
