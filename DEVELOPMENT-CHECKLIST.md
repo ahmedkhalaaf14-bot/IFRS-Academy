@@ -15,3 +15,5 @@
 No IAS20 expansion before explicit approval. No browser or source-book verification claimed in this round.
 
 - [x] Implement IAS16 bilingual full-lesson search, local bookmarks and per-lesson notes; syntax parsed. Browser verification pending; highlights/accessibility audit still open.
+
+- [x] Add local self-marking for all 14 IAS16 cases (198 available marks), validation, assessed-mark summary and answer save feedback. Syntax passed; timed exam and browser verification pending.
