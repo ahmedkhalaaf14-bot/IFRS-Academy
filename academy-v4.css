@@ -78,3 +78,6 @@ body:not(.dark)>header,body:not(.dark)>nav{background:#faf7efed;color:#173e3b;bo
 
 /* Wider desktop textbook, compact contents */
 @media screen and (min-width:1000px){body .library-panel.textbook{grid-template-columns:210px minmax(0,1fr);column-gap:18px}body .textbook #toc16{padding:12px 8px}body .textbook #toc16 a{gap:8px;padding:10px 5px}body .textbook .toc-title>span{font-size:15px}body .textbook .toc-title small{font-size:14px}body .textbook #body16{margin-left:2px}}
+
+/* Align header and sidebar edges; remove legacy gold active border */
+body>nav button.active b{background:transparent!important;color:inherit}body>nav button.active{border-inline-start:0!important}body>nav button b svg{stroke:currentColor} @media screen and (min-width:1000px){body:has(>nav){padding-left:225px}body>header{box-sizing:border-box;margin-left:-225px;height:76px;min-height:76px;padding:12px 24px;border:0!important;border-bottom:1px solid var(--line)!important;border-radius:0}body>nav{box-sizing:border-box;top:76px;width:225px;border:0!important;border-right:1px solid var(--line)!important;border-radius:0;padding:12px 10px}body>nav button{box-sizing:border-box;width:100%;margin:0;min-height:44px}body>nav button b{padding:0;background:transparent}body>main{margin-inline:auto}}
