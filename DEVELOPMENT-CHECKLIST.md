@@ -21,3 +21,5 @@ No IAS20 expansion before explicit approval. No browser or source-book verificat
 - Preview 19: all 14 IAS16 cases selectable in timed exam; duration proportional to marks, prior attempt archived, self-assessment maximum follows selected case. JS syntax checked; browser and deployment verification pending. Archive review UI and full mock still pending.
 
 - 2026-12-16: archived exam review now exposes saved answer, bilingual question/model answer and marking guide; failed score writes restore prior in-memory score. Syntax parsed successfully. Browser and deployment verification still pending.
+
+- 2026-12-16: exam start restores previous in-memory attempt on failed persistence and attempts archive rollback; manual submission reports failed persistence instead of showing successful submission. Syntax parsed. Browser/storage fault injection and deployment pending; rollback is best effort, not atomic.
