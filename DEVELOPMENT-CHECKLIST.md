@@ -13,3 +13,5 @@
 - [ ] Final regression tests and deployment verification.
 
 No IAS20 expansion before explicit approval. No browser or source-book verification claimed in this round.
+
+- [x] Implement IAS16 bilingual full-lesson search, local bookmarks and per-lesson notes; syntax parsed. Browser verification pending; highlights/accessibility audit still open.
