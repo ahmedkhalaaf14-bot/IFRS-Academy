@@ -27,3 +27,6 @@ No IAS20 expansion before explicit approval. No browser or source-book verificat
 - 2026-12-16: weekly schedule validates individual saved entries, enforces Friday rest, validates clock ranges and retains prior plan on storage write failure. JavaScript syntax parsed; browser and deployment verification pending. Existing storage key retained.
 
 - 2026-12-16: mobile More menu now links its controlled panel, focuses first enabled item on open, restores focus on Escape/selection, and preserves disabled state. Browser keyboard and deployment verification pending; no storage changes.
+
+- 2026-12-17: release check uses a 12-second abort timeout; accepting an update now preserves the current URL, existing query parameters and fragment. Commit 201c553. Browser, syntax and deployment verification remain pending.
+- Official ACCA December 2026–June 2027 scope confirmed IAS16 is examinable: https://www.accaglobal.com/content/dam/acca/global/PDF-students/ifr/ifrint/dipifr_d26_j27_examinable_docs.pdf ; study guide https://www.accaglobal.com/content/dam/acca/global/PDF-students/ifr/ifrint/dipifr_d26_j27_syllabus_and_study_guide.pdf . Detailed lesson mapping and BPP audit remain pending.
