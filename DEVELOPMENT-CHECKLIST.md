@@ -32,3 +32,5 @@ No IAS20 expansion before explicit approval. No browser or source-book verificat
 - Official ACCA December 2026–June 2027 scope confirmed IAS16 is examinable: https://www.accaglobal.com/content/dam/acca/global/PDF-students/ifr/ifrint/dipifr_d26_j27_examinable_docs.pdf ; study guide https://www.accaglobal.com/content/dam/acca/global/PDF-students/ifr/ifrint/dipifr_d26_j27_syllabus_and_study_guide.pdf . Detailed lesson mapping and BPP audit remain pending.
 
 - 2026-12-17: release notice clears after a valid server response no longer advertises a newer release; live status is separated from the interactive update button. Commit 4f72cd0. Script cache key updated. Syntax/browser verification pending; public Pages URL could not be retrieved by web lookup. No storage or IAS16 content changes.
+
+- 2026-12-17: added Node regression tests for release notification, reader URL preservation, rollback and malformed release values (`node --test tests/release-check.test.cjs`), commit c2a17ce. Test execution and real browser verification pending; no production or storage changes.
