@@ -36,3 +36,5 @@ No IAS20 expansion before explicit approval. No browser or source-book verificat
 - 2026-12-17: added Node regression tests for release notification, reader URL preservation, rollback and malformed release values (`node --test tests/release-check.test.cjs`), commit c2a17ce. Test execution and real browser verification pending; no production or storage changes.
 
 - 2026-12-17: corrected all three case-answer locators in `.github/workflows/ias16-browser.yml` to exclude personal lesson notes, retaining the 14-case assertion. Test-only commit f07cfae; full CI result and Pages deployment still pending. No application or storage changes.
+
+- 2026-12-17: Chromium acceptance passed on both locator-fix and checklist commits (runs 50063029108 and 50063060561). Verified workflow covers 42 lessons, 14 case answers, language switching, answer persistence, completion persistence and reader exit without page errors. Added Node release regression tests to acceptance CI in 02397b0; new run pending. Pages live URL lookup failed; deployment remains unverified. Mobile, timed exam and BPP audit remain open.
