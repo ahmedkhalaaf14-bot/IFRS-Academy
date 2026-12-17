@@ -58,5 +58,16 @@ jobs:
               page.locator("#exit16").click()
               expect(page.locator("#body16")).to_have_count(0)
               assert not errors, errors
+              mobile = browser.new_page(viewport={"width": 390, "height": 844}, is_mobile=True, has_touch=True)
+              mobile.on("pageerror", lambda e: errors.append(str(e)))
+              mobile.goto("http://127.0.0.1:8765/index.html")
+              mobile.wait_for_function("typeof window.openExpandedIAS16 === 'function'")
+              mobile.evaluate("window.openExpandedIAS16()")
+              expect(mobile.locator("#body16 > article")).to_have_count(42)
+              expect(mobile.locator("#exit16")).to_be_visible()
+              mobile.locator("#exit16").click()
+              expect(mobile.locator("#body16")).to_have_count(0)
+              assert not errors, errors
+              mobile.close()
               browser.close()
           PY
