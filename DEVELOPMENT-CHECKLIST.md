@@ -34,3 +34,5 @@ No IAS20 expansion before explicit approval. No browser or source-book verificat
 - 2026-12-17: release notice clears after a valid server response no longer advertises a newer release; live status is separated from the interactive update button. Commit 4f72cd0. Script cache key updated. Syntax/browser verification pending; public Pages URL could not be retrieved by web lookup. No storage or IAS16 content changes.
 
 - 2026-12-17: added Node regression tests for release notification, reader URL preservation, rollback and malformed release values (`node --test tests/release-check.test.cjs`), commit c2a17ce. Test execution and real browser verification pending; no production or storage changes.
+
+- 2026-12-17: corrected all three case-answer locators in `.github/workflows/ias16-browser.yml` to exclude personal lesson notes, retaining the 14-case assertion. Test-only commit f07cfae; full CI result and Pages deployment still pending. No application or storage changes.
